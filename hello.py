@@ -10,5 +10,5 @@ print(name)
 
 redis_cli.delete('hello')
 name=redis_cli.get('hello')
-x=1
+
 print(name)
