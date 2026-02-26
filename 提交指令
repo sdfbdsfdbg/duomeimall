@@ -1,0 +1,8 @@
+# 1. 暂存所有改动
+git add .
+
+# 2. 提交到本地仓库（写清楚你改了什么）
+git commit -m "这里写你的更新说明"
+
+# 3. 一键推送到两个云端
+git push origin master

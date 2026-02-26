@@ -7,12 +7,15 @@
 <body>
 <a href="#">chuowchuocchuow</a>
 <ul>
-    
     <li>xiyouji</li>
     <li>xiyouji</li>
 </ul>
 <ul>
     {% for book in books %}
+        <li>书名：{{ book.name }}</li>
+    {% empty %}
+        <li>没有书</li>
+    {% endfor %}
 </ul>
 </body>
 </html>
